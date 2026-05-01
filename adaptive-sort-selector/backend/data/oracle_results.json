@@ -1,0 +1,3560 @@
+{
+  "metadata": {
+    "num_experiments": 60,
+    "num_runs_per_algo": 5,
+    "base_seed": 42,
+    "sizes": [500, 1000, 5000, 10000, 50000, 100000],
+    "distributions": ["random_uniform", "nearly_sorted", "reverse_sorted", "many_duplicates", "few_unique", "pipe_organ", "sorted", "small_range", "large_range", "clustered"],
+    "rule_based_accuracy": 0.6167,
+    "oracle_distribution": {
+      "counting_sort": 48,
+      "heapsort": 0,
+      "insertion_sort": 6,
+      "merge_sort": 0,
+      "quicksort": 0,
+      "radix_sort": 6
+    }
+  },
+  "results": [
+    {
+      "distribution": "random_uniform",
+      "n": 500,
+      "seed": 42,
+      "features": {
+        "n": 500,
+        "sortedness": 0.505000,
+        "cardinality_ratio": 0.662000
+      },
+      "feature_extraction_time_us": 92.50,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0028,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0028,
+          "comparisons": 998,
+          "swaps": 1000,
+          "memory_bytes": 3996,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.0638,
+          "comparisons": 7411,
+          "swaps": 4036,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.0962,
+          "comparisons": 58408,
+          "swaps": 57916,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0203,
+          "comparisons": 4659,
+          "swaps": 4323,
+          "memory_bytes": 2000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0235,
+          "comparisons": 6893,
+          "swaps": 1809,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0156,
+          "comparisons": 2000,
+          "swaps": 2000,
+          "memory_bytes": 3024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "random_uniform",
+      "n": 1000,
+      "seed": 42,
+      "features": {
+        "n": 1000,
+        "sortedness": 0.485000,
+        "cardinality_ratio": 0.800000
+      },
+      "feature_extraction_time_us": 115.00,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0050,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0050,
+          "comparisons": 1998,
+          "swaps": 2000,
+          "memory_bytes": 7992,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.0932,
+          "comparisons": 16858,
+          "swaps": 9073,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.3347,
+          "comparisons": 243974,
+          "swaps": 242982,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0578,
+          "comparisons": 10175,
+          "swaps": 9495,
+          "memory_bytes": 4000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0823,
+          "comparisons": 15178,
+          "swaps": 3850,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0265,
+          "comparisons": 4000,
+          "swaps": 4000,
+          "memory_bytes": 5024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "random_uniform",
+      "n": 5000,
+      "seed": 42,
+      "features": {
+        "n": 5000,
+        "sortedness": 0.515000,
+        "cardinality_ratio": 0.960000
+      },
+      "feature_extraction_time_us": 82.70,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0360,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0360,
+          "comparisons": 9998,
+          "swaps": 10000,
+          "memory_bytes": 39996,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.5046,
+          "comparisons": 107630,
+          "swaps": 57097,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 7.3898,
+          "comparisons": 6260032,
+          "swaps": 6255043,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.4329,
+          "comparisons": 58494,
+          "swaps": 55935,
+          "memory_bytes": 20000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.4798,
+          "comparisons": 91594,
+          "swaps": 21689,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.1053,
+          "comparisons": 20000,
+          "swaps": 20000,
+          "memory_bytes": 21024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "random_uniform",
+      "n": 10000,
+      "seed": 42,
+      "features": {
+        "n": 10000,
+        "sortedness": 0.560000,
+        "cardinality_ratio": 0.960000
+      },
+      "feature_extraction_time_us": 66.90,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0823,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0823,
+          "comparisons": 19998,
+          "swaps": 20000,
+          "memory_bytes": 79992,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 1.1056,
+          "comparisons": 235325,
+          "swaps": 124177,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 22.5979,
+          "comparisons": 25125880,
+          "swaps": 25115892,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.8566,
+          "comparisons": 126999,
+          "swaps": 121871,
+          "memory_bytes": 40000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.9181,
+          "comparisons": 190207,
+          "swaps": 46370,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.1949,
+          "comparisons": 40000,
+          "swaps": 40000,
+          "memory_bytes": 41024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "random_uniform",
+      "n": 50000,
+      "seed": 42,
+      "features": {
+        "n": 50000,
+        "sortedness": 0.560000,
+        "cardinality_ratio": 0.996000
+      },
+      "feature_extraction_time_us": 64.70,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.5190,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.5190,
+          "comparisons": 99998,
+          "swaps": 100000,
+          "memory_bytes": 399988,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 7.3824,
+          "comparisons": 1409874,
+          "swaps": 737596,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 604.5822,
+          "comparisons": 621151767,
+          "swaps": 621101780,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 5.2223,
+          "comparisons": 769454,
+          "swaps": 739966,
+          "memory_bytes": 200000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 5.9893,
+          "comparisons": 1083287,
+          "swaps": 259193,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 1.0357,
+          "comparisons": 200000,
+          "swaps": 200000,
+          "memory_bytes": 201024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "random_uniform",
+      "n": 100000,
+      "seed": 42,
+      "features": {
+        "n": 100000,
+        "sortedness": 0.555000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 82.60,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 1.1303,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 1.1303,
+          "comparisons": 199998,
+          "swaps": 200000,
+          "memory_bytes": 799992,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 15.5127,
+          "comparisons": 3019751,
+          "swaps": 1574978,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 2407.0759,
+          "comparisons": 2500621313,
+          "swaps": 2500521327,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 10.8555,
+          "comparisons": 1638779,
+          "swaps": 1579827,
+          "memory_bytes": 400000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 11.8494,
+          "comparisons": 2270088,
+          "swaps": 543556,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 2.0541,
+          "comparisons": 400000,
+          "swaps": 400000,
+          "memory_bytes": 401024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "nearly_sorted",
+      "n": 500,
+      "seed": 42,
+      "features": {
+        "n": 500,
+        "sortedness": 0.905000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 198.50,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0025,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0025,
+          "comparisons": 998,
+          "swaps": 1000,
+          "memory_bytes": 4000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.0324,
+          "comparisons": 7708,
+          "swaps": 4299,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.0117,
+          "comparisons": 7276,
+          "swaps": 6779,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0117,
+          "comparisons": 2928,
+          "swaps": 2826,
+          "memory_bytes": 2000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0115,
+          "comparisons": 6540,
+          "swaps": 751,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0138,
+          "comparisons": 2000,
+          "swaps": 2000,
+          "memory_bytes": 3024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "nearly_sorted",
+      "n": 1000,
+      "seed": 42,
+      "features": {
+        "n": 1000,
+        "sortedness": 0.910000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 101.30,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0046,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0046,
+          "comparisons": 1998,
+          "swaps": 2000,
+          "memory_bytes": 8000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.0962,
+          "comparisons": 17500,
+          "swaps": 9668,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.0620,
+          "comparisons": 26775,
+          "swaps": 25778,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0277,
+          "comparisons": 6882,
+          "swaps": 6619,
+          "memory_bytes": 4000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0272,
+          "comparisons": 14594,
+          "swaps": 1508,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0257,
+          "comparisons": 4000,
+          "swaps": 4000,
+          "memory_bytes": 5024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "nearly_sorted",
+      "n": 5000,
+      "seed": 42,
+      "features": {
+        "n": 5000,
+        "sortedness": 0.895000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 59.20,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0526,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0526,
+          "comparisons": 9998,
+          "swaps": 10000,
+          "memory_bytes": 40000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.4910,
+          "comparisons": 111710,
+          "swaps": 60406,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.9927,
+          "comparisons": 761813,
+          "swaps": 756814,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.2030,
+          "comparisons": 46786,
+          "swaps": 47028,
+          "memory_bytes": 20000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.1793,
+          "comparisons": 85061,
+          "swaps": 7980,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.1054,
+          "comparisons": 20000,
+          "swaps": 20000,
+          "memory_bytes": 21024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "nearly_sorted",
+      "n": 10000,
+      "seed": 42,
+      "features": {
+        "n": 10000,
+        "sortedness": 0.910000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 58.00,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.1080,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.1080,
+          "comparisons": 19998,
+          "swaps": 20000,
+          "memory_bytes": 80000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.8853,
+          "comparisons": 243581,
+          "swaps": 130930,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 2.8957,
+          "comparisons": 3129351,
+          "swaps": 3119352,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.3277,
+          "comparisons": 104155,
+          "swaps": 104203,
+          "memory_bytes": 40000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.3166,
+          "comparisons": 179320,
+          "swaps": 16144,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.3750,
+          "comparisons": 40000,
+          "swaps": 40000,
+          "memory_bytes": 41024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "nearly_sorted",
+      "n": 50000,
+      "seed": 42,
+      "features": {
+        "n": 50000,
+        "sortedness": 0.925000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 56.60,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.5155,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.5155,
+          "comparisons": 99998,
+          "swaps": 100000,
+          "memory_bytes": 400000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 4.9703,
+          "comparisons": 1451361,
+          "swaps": 771228,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 66.8154,
+          "comparisons": 76572029,
+          "swaps": 76522030,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 1.8929,
+          "comparisons": 634572,
+          "swaps": 625204,
+          "memory_bytes": 200000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 1.6379,
+          "comparisons": 1102876,
+          "swaps": 83066,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 1.8891,
+          "comparisons": 200000,
+          "swaps": 200000,
+          "memory_bytes": 201024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "nearly_sorted",
+      "n": 100000,
+      "seed": 42,
+      "features": {
+        "n": 100000,
+        "sortedness": 0.905000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 80.50,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.5778,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.5778,
+          "comparisons": 199998,
+          "swaps": 200000,
+          "memory_bytes": 800000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 9.6315,
+          "comparisons": 3103965,
+          "swaps": 1642448,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 287.2251,
+          "comparisons": 308506803,
+          "swaps": 308406804,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 4.4590,
+          "comparisons": 1369325,
+          "swaps": 1350774,
+          "memory_bytes": 400000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 3.3445,
+          "comparisons": 2279667,
+          "swaps": 168708,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 2.4373,
+          "comparisons": 400000,
+          "swaps": 400000,
+          "memory_bytes": 401024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "reverse_sorted",
+      "n": 500,
+      "seed": 42,
+      "features": {
+        "n": 500,
+        "sortedness": 0.000000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 186.30,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0018,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0018,
+          "comparisons": 998,
+          "swaps": 1000,
+          "memory_bytes": 4000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.0172,
+          "comparisons": 7010,
+          "swaps": 3676,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.1094,
+          "comparisons": 124750,
+          "swaps": 124750,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0120,
+          "comparisons": 4900,
+          "swaps": 6160,
+          "memory_bytes": 2000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0102,
+          "comparisons": 9145,
+          "swaps": 1484,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0101,
+          "comparisons": 2000,
+          "swaps": 2000,
+          "memory_bytes": 3024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "reverse_sorted",
+      "n": 1000,
+      "seed": 42,
+      "features": {
+        "n": 1000,
+        "sortedness": 0.000000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 41.70,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0033,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0033,
+          "comparisons": 1998,
+          "swaps": 2000,
+          "memory_bytes": 8000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.0602,
+          "comparisons": 15965,
+          "swaps": 8316,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.4126,
+          "comparisons": 499500,
+          "swaps": 499500,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0262,
+          "comparisons": 10300,
+          "swaps": 13320,
+          "memory_bytes": 4000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0204,
+          "comparisons": 20451,
+          "swaps": 2986,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0182,
+          "comparisons": 4000,
+          "swaps": 4000,
+          "memory_bytes": 5024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "reverse_sorted",
+      "n": 5000,
+      "seed": 42,
+      "features": {
+        "n": 5000,
+        "sortedness": 0.000000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 43.70,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0356,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0356,
+          "comparisons": 9998,
+          "swaps": 10000,
+          "memory_bytes": 40000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.3784,
+          "comparisons": 103227,
+          "swaps": 53436,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 11.1094,
+          "comparisons": 12497500,
+          "swaps": 12497500,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.1135,
+          "comparisons": 44324,
+          "swaps": 66960,
+          "memory_bytes": 20000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.1099,
+          "comparisons": 130689,
+          "swaps": 15426,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0974,
+          "comparisons": 20000,
+          "swaps": 20000,
+          "memory_bytes": 21024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "reverse_sorted",
+      "n": 10000,
+      "seed": 42,
+      "features": {
+        "n": 10000,
+        "sortedness": 0.000000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 51.80,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0989,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0989,
+          "comparisons": 19998,
+          "swaps": 20000,
+          "memory_bytes": 80000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 1.1516,
+          "comparisons": 226682,
+          "swaps": 116696,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 43.6431,
+          "comparisons": 49995000,
+          "swaps": 49995000,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.2730,
+          "comparisons": 93648,
+          "swaps": 143920,
+          "memory_bytes": 40000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.3404,
+          "comparisons": 285133,
+          "swaps": 30876,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.2902,
+          "comparisons": 40000,
+          "swaps": 40000,
+          "memory_bytes": 41024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "reverse_sorted",
+      "n": 50000,
+      "seed": 42,
+      "features": {
+        "n": 50000,
+        "sortedness": 0.000000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 73.70,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.3420,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.3420,
+          "comparisons": 99998,
+          "swaps": 100000,
+          "memory_bytes": 400000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 4.5639,
+          "comparisons": 1366047,
+          "swaps": 698892,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 1154.8836,
+          "comparisons": 1249975000,
+          "swaps": 1249975000,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 1.6013,
+          "comparisons": 579408,
+          "swaps": 880512,
+          "memory_bytes": 200000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 1.3671,
+          "comparisons": 1723948,
+          "swaps": 157716,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 1.3115,
+          "comparisons": 200000,
+          "swaps": 200000,
+          "memory_bytes": 201024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "reverse_sorted",
+      "n": 100000,
+      "seed": 42,
+      "features": {
+        "n": 100000,
+        "sortedness": 0.000000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 51.70,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.4787,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.4787,
+          "comparisons": 199998,
+          "swaps": 200000,
+          "memory_bytes": 800000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 8.9294,
+          "comparisons": 2926640,
+          "swaps": 1497434,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 4313.4290,
+          "comparisons": 4999950000,
+          "swaps": 4999950000,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 3.1560,
+          "comparisons": 1208816,
+          "swaps": 1861024,
+          "memory_bytes": 400000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 2.7472,
+          "comparisons": 3691420,
+          "swaps": 315480,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 2.3669,
+          "comparisons": 400000,
+          "swaps": 400000,
+          "memory_bytes": 401024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "many_duplicates",
+      "n": 500,
+      "seed": 42,
+      "features": {
+        "n": 500,
+        "sortedness": 0.520000,
+        "cardinality_ratio": 0.100000
+      },
+      "feature_extraction_time_us": 11.40,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0016,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0016,
+          "comparisons": 998,
+          "swaps": 1000,
+          "memory_bytes": 2200,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.0212,
+          "comparisons": 7385,
+          "swaps": 3983,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.0537,
+          "comparisons": 57293,
+          "swaps": 56800,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0129,
+          "comparisons": 4624,
+          "swaps": 4295,
+          "memory_bytes": 2000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0110,
+          "comparisons": 6604,
+          "swaps": 1915,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0115,
+          "comparisons": 2000,
+          "swaps": 2000,
+          "memory_bytes": 3024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "many_duplicates",
+      "n": 1000,
+      "seed": 42,
+      "features": {
+        "n": 1000,
+        "sortedness": 0.495000,
+        "cardinality_ratio": 0.198000
+      },
+      "feature_extraction_time_us": 15.00,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0030,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0030,
+          "comparisons": 1998,
+          "swaps": 2000,
+          "memory_bytes": 4400,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.0682,
+          "comparisons": 16790,
+          "swaps": 8995,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.2111,
+          "comparisons": 241801,
+          "swaps": 240808,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0328,
+          "comparisons": 10132,
+          "swaps": 9454,
+          "memory_bytes": 4000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0393,
+          "comparisons": 14707,
+          "swaps": 4082,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0221,
+          "comparisons": 4000,
+          "swaps": 4000,
+          "memory_bytes": 5024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "many_duplicates",
+      "n": 5000,
+      "seed": 42,
+      "features": {
+        "n": 5000,
+        "sortedness": 0.520000,
+        "cardinality_ratio": 0.634000
+      },
+      "feature_extraction_time_us": 37.90,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0256,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0256,
+          "comparisons": 9998,
+          "swaps": 10000,
+          "memory_bytes": 22000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.5082,
+          "comparisons": 107607,
+          "swaps": 57048,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 5.2228,
+          "comparisons": 6248958,
+          "swaps": 6243966,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.3697,
+          "comparisons": 58467,
+          "swaps": 55913,
+          "memory_bytes": 20000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.4514,
+          "comparisons": 87358,
+          "swaps": 23004,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.1080,
+          "comparisons": 20000,
+          "swaps": 20000,
+          "memory_bytes": 21024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "many_duplicates",
+      "n": 10000,
+      "seed": 42,
+      "features": {
+        "n": 10000,
+        "sortedness": 0.560000,
+        "cardinality_ratio": 0.768000
+      },
+      "feature_extraction_time_us": 57.40,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0593,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0593,
+          "comparisons": 19998,
+          "swaps": 20000,
+          "memory_bytes": 44000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 1.1619,
+          "comparisons": 235270,
+          "swaps": 124104,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 21.7114,
+          "comparisons": 25103078,
+          "swaps": 25093086,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.7960,
+          "comparisons": 126973,
+          "swaps": 121848,
+          "memory_bytes": 40000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.7875,
+          "comparisons": 187605,
+          "swaps": 48395,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.2119,
+          "comparisons": 40000,
+          "swaps": 40000,
+          "memory_bytes": 41024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "many_duplicates",
+      "n": 50000,
+      "seed": 42,
+      "features": {
+        "n": 50000,
+        "sortedness": 0.560000,
+        "cardinality_ratio": 0.948000
+      },
+      "feature_extraction_time_us": 61.50,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.4670,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.4670,
+          "comparisons": 99998,
+          "swaps": 100000,
+          "memory_bytes": 220000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 7.1174,
+          "comparisons": 1409753,
+          "swaps": 737435,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 552.9171,
+          "comparisons": 621039535,
+          "swaps": 620989546,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 5.5880,
+          "comparisons": 769423,
+          "swaps": 739941,
+          "memory_bytes": 200000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 5.1284,
+          "comparisons": 1082353,
+          "swaps": 269535,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.9953,
+          "comparisons": 200000,
+          "swaps": 200000,
+          "memory_bytes": 201024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "many_duplicates",
+      "n": 100000,
+      "seed": 42,
+      "features": {
+        "n": 100000,
+        "sortedness": 0.550000,
+        "cardinality_ratio": 0.968000
+      },
+      "feature_extraction_time_us": 65.80,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 1.1160,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 1.1160,
+          "comparisons": 199998,
+          "swaps": 200000,
+          "memory_bytes": 440000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 15.6374,
+          "comparisons": 3019723,
+          "swaps": 1574897,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 2345.2212,
+          "comparisons": 2500437408,
+          "swaps": 2500337420,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 10.1984,
+          "comparisons": 1638670,
+          "swaps": 1579786,
+          "memory_bytes": 400000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 9.6738,
+          "comparisons": 2328141,
+          "swaps": 561362,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 2.3636,
+          "comparisons": 400000,
+          "swaps": 400000,
+          "memory_bytes": 401024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "few_unique",
+      "n": 500,
+      "seed": 42,
+      "features": {
+        "n": 500,
+        "sortedness": 0.640000,
+        "cardinality_ratio": 0.010000
+      },
+      "feature_extraction_time_us": 5.40,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0033,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0033,
+          "comparisons": 998,
+          "swaps": 1000,
+          "memory_bytes": 5964,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.0217,
+          "comparisons": 6387,
+          "swaps": 3292,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.0599,
+          "comparisons": 46215,
+          "swaps": 45717,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0183,
+          "comparisons": 4111,
+          "swaps": 3967,
+          "memory_bytes": 2000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0118,
+          "comparisons": 6408,
+          "swaps": 2165,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0146,
+          "comparisons": 2000,
+          "swaps": 2000,
+          "memory_bytes": 3024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "few_unique",
+      "n": 1000,
+      "seed": 42,
+      "features": {
+        "n": 1000,
+        "sortedness": 0.620000,
+        "cardinality_ratio": 0.010000
+      },
+      "feature_extraction_time_us": 4.40,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0085,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0085,
+          "comparisons": 1998,
+          "swaps": 2000,
+          "memory_bytes": 7964,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.0598,
+          "comparisons": 14203,
+          "swaps": 7267,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.2161,
+          "comparisons": 194981,
+          "swaps": 193983,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0319,
+          "comparisons": 8974,
+          "swaps": 8758,
+          "memory_bytes": 4000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0261,
+          "comparisons": 13900,
+          "swaps": 4802,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0315,
+          "comparisons": 4000,
+          "swaps": 4000,
+          "memory_bytes": 5024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "few_unique",
+      "n": 5000,
+      "seed": 42,
+      "features": {
+        "n": 5000,
+        "sortedness": 0.640000,
+        "cardinality_ratio": 0.010000
+      },
+      "feature_extraction_time_us": 5.30,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0290,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0290,
+          "comparisons": 9998,
+          "swaps": 10000,
+          "memory_bytes": 23964,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.4846,
+          "comparisons": 90264,
+          "swaps": 46019,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 4.7995,
+          "comparisons": 5003305,
+          "swaps": 4998307,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.2027,
+          "comparisons": 53005,
+          "swaps": 53697,
+          "memory_bytes": 20000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.1868,
+          "comparisons": 80436,
+          "swaps": 29797,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.1251,
+          "comparisons": 20000,
+          "swaps": 20000,
+          "memory_bytes": 21024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "few_unique",
+      "n": 10000,
+      "seed": 42,
+      "features": {
+        "n": 10000,
+        "sortedness": 0.650000,
+        "cardinality_ratio": 0.010000
+      },
+      "feature_extraction_time_us": 4.60,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0578,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0578,
+          "comparisons": 19998,
+          "swaps": 20000,
+          "memory_bytes": 43964,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.7046,
+          "comparisons": 196004,
+          "swaps": 99791,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 17.8868,
+          "comparisons": 20091451,
+          "swaps": 20081453,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.4315,
+          "comparisons": 115131,
+          "swaps": 117502,
+          "memory_bytes": 40000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.3337,
+          "comparisons": 176618,
+          "swaps": 64366,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.2594,
+          "comparisons": 40000,
+          "swaps": 40000,
+          "memory_bytes": 41024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "few_unique",
+      "n": 50000,
+      "seed": 42,
+      "features": {
+        "n": 50000,
+        "sortedness": 0.630000,
+        "cardinality_ratio": 0.010000
+      },
+      "feature_extraction_time_us": 4.70,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.2563,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.2563,
+          "comparisons": 99998,
+          "swaps": 100000,
+          "memory_bytes": 203964,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 3.9248,
+          "comparisons": 1158812,
+          "swaps": 588106,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 456.1603,
+          "comparisons": 497243061,
+          "swaps": 497193063,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 2.9623,
+          "comparisons": 692450,
+          "swaps": 712043,
+          "memory_bytes": 200000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 2.0325,
+          "comparisons": 985225,
+          "swaps": 380941,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 1.3317,
+          "comparisons": 200000,
+          "swaps": 200000,
+          "memory_bytes": 201024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "few_unique",
+      "n": 100000,
+      "seed": 42,
+      "features": {
+        "n": 100000,
+        "sortedness": 0.625000,
+        "cardinality_ratio": 0.010000
+      },
+      "feature_extraction_time_us": 6.00,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.4137,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.4137,
+          "comparisons": 199998,
+          "swaps": 200000,
+          "memory_bytes": 403964,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 7.9494,
+          "comparisons": 2470533,
+          "swaps": 1252342,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 1851.3278,
+          "comparisons": 2002373701,
+          "swaps": 2002273703,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 4.8222,
+          "comparisons": 1475351,
+          "swaps": 1523806,
+          "memory_bytes": 400000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 3.9582,
+          "comparisons": 2066740,
+          "swaps": 811954,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 2.3033,
+          "comparisons": 400000,
+          "swaps": 400000,
+          "memory_bytes": 401024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "pipe_organ",
+      "n": 500,
+      "seed": 42,
+      "features": {
+        "n": 500,
+        "sortedness": 0.625000,
+        "cardinality_ratio": 0.500000
+      },
+      "feature_extraction_time_us": 28.70,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0016,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0016,
+          "comparisons": 998,
+          "swaps": 1000,
+          "memory_bytes": 3000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.0214,
+          "comparisons": 7621,
+          "swaps": 4113,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.0556,
+          "comparisons": 62749,
+          "swaps": 62250,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0093,
+          "comparisons": 3563,
+          "swaps": 4330,
+          "memory_bytes": 2000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0146,
+          "comparisons": 12039,
+          "swaps": 1702,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0116,
+          "comparisons": 2000,
+          "swaps": 2000,
+          "memory_bytes": 3024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "pipe_organ",
+      "n": 1000,
+      "seed": 42,
+      "features": {
+        "n": 1000,
+        "sortedness": 0.500000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 48.40,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0031,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0031,
+          "comparisons": 1998,
+          "swaps": 2000,
+          "memory_bytes": 6000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.0591,
+          "comparisons": 17271,
+          "swaps": 9235,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.2098,
+          "comparisons": 250499,
+          "swaps": 249500,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0186,
+          "comparisons": 7627,
+          "swaps": 9660,
+          "memory_bytes": 4000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0406,
+          "comparisons": 27917,
+          "swaps": 3615,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0194,
+          "comparisons": 4000,
+          "swaps": 4000,
+          "memory_bytes": 5024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "pipe_organ",
+      "n": 5000,
+      "seed": 42,
+      "features": {
+        "n": 5000,
+        "sortedness": 0.500000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 39.30,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0293,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0293,
+          "comparisons": 9998,
+          "swaps": 10000,
+          "memory_bytes": 30000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.4061,
+          "comparisons": 109117,
+          "swaps": 57477,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 5.3678,
+          "comparisons": 6252499,
+          "swaps": 6247500,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.1030,
+          "comparisons": 38223,
+          "swaps": 55980,
+          "memory_bytes": 20000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.2559,
+          "comparisons": 192365,
+          "swaps": 20681,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0905,
+          "comparisons": 20000,
+          "swaps": 20000,
+          "memory_bytes": 21024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "pipe_organ",
+      "n": 10000,
+      "seed": 42,
+      "features": {
+        "n": 10000,
+        "sortedness": 0.500000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 52.80,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0646,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0646,
+          "comparisons": 19998,
+          "swaps": 20000,
+          "memory_bytes": 60000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.8509,
+          "comparisons": 238379,
+          "swaps": 125173,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 21.6974,
+          "comparisons": 25004999,
+          "swaps": 24995000,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.2137,
+          "comparisons": 81447,
+          "swaps": 121960,
+          "memory_bytes": 40000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.5279,
+          "comparisons": 435647,
+          "swaps": 44148,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.2072,
+          "comparisons": 40000,
+          "swaps": 40000,
+          "memory_bytes": 41024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "pipe_organ",
+      "n": 50000,
+      "seed": 42,
+      "features": {
+        "n": 50000,
+        "sortedness": 0.500000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 53.60,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.3264,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.3264,
+          "comparisons": 99998,
+          "swaps": 100000,
+          "memory_bytes": 300000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 4.7074,
+          "comparisons": 1424629,
+          "swaps": 741426,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 597.8315,
+          "comparisons": 625024999,
+          "swaps": 624975000,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 1.4345,
+          "comparisons": 488207,
+          "swaps": 740256,
+          "memory_bytes": 200000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 3.1453,
+          "comparisons": 2784831,
+          "swaps": 250820,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 1.2384,
+          "comparisons": 200000,
+          "swaps": 200000,
+          "memory_bytes": 201024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "pipe_organ",
+      "n": 100000,
+      "seed": 42,
+      "features": {
+        "n": 100000,
+        "sortedness": 0.500000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 51.60,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.4993,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.4993,
+          "comparisons": 199998,
+          "swaps": 200000,
+          "memory_bytes": 600000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 9.8892,
+          "comparisons": 3050098,
+          "swaps": 1585853,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 2277.2023,
+          "comparisons": 2500049999,
+          "swaps": 2499950000,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 2.6210,
+          "comparisons": 1026415,
+          "swaps": 1580512,
+          "memory_bytes": 400000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 7.0729,
+          "comparisons": 6247131,
+          "swaps": 528385,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 2.6966,
+          "comparisons": 400000,
+          "swaps": 400000,
+          "memory_bytes": 401024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "sorted",
+      "n": 500,
+      "seed": 42,
+      "features": {
+        "n": 500,
+        "sortedness": 1.000000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 156.10,
+      "oracle_algorithm": "insertion_sort",
+      "oracle_time_ms": 0.0007,
+      "rule_prediction": "insertion_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0018,
+          "comparisons": 998,
+          "swaps": 1000,
+          "memory_bytes": 4000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.0243,
+          "comparisons": 7756,
+          "swaps": 4354,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.0007,
+          "comparisons": 499,
+          "swaps": 0,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0042,
+          "comparisons": 1728,
+          "swaps": 2500,
+          "memory_bytes": 2000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0072,
+          "comparisons": 6396,
+          "swaps": 664,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0101,
+          "comparisons": 2000,
+          "swaps": 2000,
+          "memory_bytes": 3024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "sorted",
+      "n": 1000,
+      "seed": 42,
+      "features": {
+        "n": 1000,
+        "sortedness": 1.000000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 63.90,
+      "oracle_algorithm": "insertion_sort",
+      "oracle_time_ms": 0.0013,
+      "rule_prediction": "insertion_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0033,
+          "comparisons": 1998,
+          "swaps": 2000,
+          "memory_bytes": 8000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.0639,
+          "comparisons": 17583,
+          "swaps": 9708,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.0013,
+          "comparisons": 999,
+          "swaps": 0,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0112,
+          "comparisons": 3956,
+          "swaps": 6000,
+          "memory_bytes": 4000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0141,
+          "comparisons": 13802,
+          "swaps": 1332,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0189,
+          "comparisons": 4000,
+          "swaps": 4000,
+          "memory_bytes": 5024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "sorted",
+      "n": 5000,
+      "seed": 42,
+      "features": {
+        "n": 5000,
+        "sortedness": 1.000000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 57.30,
+      "oracle_algorithm": "insertion_sort",
+      "oracle_time_ms": 0.0061,
+      "rule_prediction": "insertion_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0356,
+          "comparisons": 9998,
+          "swaps": 10000,
+          "memory_bytes": 40000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.3937,
+          "comparisons": 112126,
+          "swaps": 60932,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.0061,
+          "comparisons": 4999,
+          "swaps": 0,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0782,
+          "comparisons": 27124,
+          "swaps": 45000,
+          "memory_bytes": 20000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0770,
+          "comparisons": 80817,
+          "swaps": 6664,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.1002,
+          "comparisons": 20000,
+          "swaps": 20000,
+          "memory_bytes": 21024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "sorted",
+      "n": 10000,
+      "seed": 42,
+      "features": {
+        "n": 10000,
+        "sortedness": 1.000000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 52.30,
+      "oracle_algorithm": "insertion_sort",
+      "oracle_time_ms": 0.0126,
+      "rule_prediction": "insertion_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0693,
+          "comparisons": 19998,
+          "swaps": 20000,
+          "memory_bytes": 80000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.8363,
+          "comparisons": 244460,
+          "swaps": 131956,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.0126,
+          "comparisons": 9999,
+          "swaps": 0,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.1594,
+          "comparisons": 59248,
+          "swaps": 100000,
+          "memory_bytes": 40000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.1598,
+          "comparisons": 171645,
+          "swaps": 13332,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.2006,
+          "comparisons": 40000,
+          "swaps": 40000,
+          "memory_bytes": 41024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "sorted",
+      "n": 50000,
+      "seed": 42,
+      "features": {
+        "n": 50000,
+        "sortedness": 1.000000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 48.50,
+      "oracle_algorithm": "insertion_sort",
+      "oracle_time_ms": 0.0605,
+      "rule_prediction": "insertion_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.3268,
+          "comparisons": 99998,
+          "swaps": 100000,
+          "memory_bytes": 400000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 4.3176,
+          "comparisons": 1455438,
+          "swaps": 773304,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.0605,
+          "comparisons": 49999,
+          "swaps": 0,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.9051,
+          "comparisons": 347008,
+          "swaps": 600000,
+          "memory_bytes": 200000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.8383,
+          "comparisons": 973535,
+          "swaps": 66664,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 1.3331,
+          "comparisons": 200000,
+          "swaps": 200000,
+          "memory_bytes": 201024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "sorted",
+      "n": 100000,
+      "seed": 42,
+      "features": {
+        "n": 100000,
+        "sortedness": 1.000000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 58.80,
+      "oracle_algorithm": "insertion_sort",
+      "oracle_time_ms": 0.1233,
+      "rule_prediction": "insertion_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.5337,
+          "comparisons": 199998,
+          "swaps": 200000,
+          "memory_bytes": 800000,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 8.8027,
+          "comparisons": 3112517,
+          "swaps": 1650854,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.1233,
+          "comparisons": 99999,
+          "swaps": 0,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 1.9475,
+          "comparisons": 744016,
+          "swaps": 1300000,
+          "memory_bytes": 400000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 1.8695,
+          "comparisons": 2047079,
+          "swaps": 133332,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 2.5411,
+          "comparisons": 400000,
+          "swaps": 400000,
+          "memory_bytes": 401024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "small_range",
+      "n": 500,
+      "seed": 42,
+      "features": {
+        "n": 500,
+        "sortedness": 0.515000,
+        "cardinality_ratio": 0.200000
+      },
+      "feature_extraction_time_us": 19.50,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0016,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0016,
+          "comparisons": 998,
+          "swaps": 1000,
+          "memory_bytes": 2400,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.0267,
+          "comparisons": 7417,
+          "swaps": 4033,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.0541,
+          "comparisons": 57925,
+          "swaps": 57432,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0140,
+          "comparisons": 4647,
+          "swaps": 4310,
+          "memory_bytes": 2000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0198,
+          "comparisons": 6766,
+          "swaps": 1860,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0118,
+          "comparisons": 2000,
+          "swaps": 2000,
+          "memory_bytes": 3024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "small_range",
+      "n": 1000,
+      "seed": 42,
+      "features": {
+        "n": 1000,
+        "sortedness": 0.495000,
+        "cardinality_ratio": 0.198000
+      },
+      "feature_extraction_time_us": 21.90,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0036,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0036,
+          "comparisons": 1998,
+          "swaps": 2000,
+          "memory_bytes": 4400,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.0650,
+          "comparisons": 16790,
+          "swaps": 8995,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.2242,
+          "comparisons": 241801,
+          "swaps": 240808,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0366,
+          "comparisons": 10132,
+          "swaps": 9454,
+          "memory_bytes": 4000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0364,
+          "comparisons": 14707,
+          "swaps": 4082,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0224,
+          "comparisons": 4000,
+          "swaps": 4000,
+          "memory_bytes": 5024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "small_range",
+      "n": 5000,
+      "seed": 42,
+      "features": {
+        "n": 5000,
+        "sortedness": 0.530000,
+        "cardinality_ratio": 0.200000
+      },
+      "feature_extraction_time_us": 16.10,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0153,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0153,
+          "comparisons": 9998,
+          "swaps": 10000,
+          "memory_bytes": 20400,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.4929,
+          "comparisons": 107291,
+          "swaps": 56694,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 5.2423,
+          "comparisons": 6198646,
+          "swaps": 6193653,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.3619,
+          "comparisons": 58303,
+          "swaps": 55817,
+          "memory_bytes": 20000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.2793,
+          "comparisons": 85815,
+          "swaps": 24606,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.1092,
+          "comparisons": 20000,
+          "swaps": 20000,
+          "memory_bytes": 21024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "small_range",
+      "n": 10000,
+      "seed": 42,
+      "features": {
+        "n": 10000,
+        "sortedness": 0.570000,
+        "cardinality_ratio": 0.200000
+      },
+      "feature_extraction_time_us": 19.90,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0542,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0542,
+          "comparisons": 19998,
+          "swaps": 20000,
+          "memory_bytes": 40400,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 1.1601,
+          "comparisons": 234146,
+          "swaps": 123211,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 21.7122,
+          "comparisons": 24876955,
+          "swaps": 24866962,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.6675,
+          "comparisons": 126591,
+          "swaps": 121648,
+          "memory_bytes": 40000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.7265,
+          "comparisons": 181671,
+          "swaps": 53771,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.2518,
+          "comparisons": 40000,
+          "swaps": 40000,
+          "memory_bytes": 41024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "small_range",
+      "n": 50000,
+      "seed": 42,
+      "features": {
+        "n": 50000,
+        "sortedness": 0.560000,
+        "cardinality_ratio": 0.196000
+      },
+      "feature_extraction_time_us": 19.80,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.1591,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.1591,
+          "comparisons": 99998,
+          "swaps": 100000,
+          "memory_bytes": 200400,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 6.2648,
+          "comparisons": 1401962,
+          "swaps": 731670,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 607.2768,
+          "comparisons": 614920093,
+          "swaps": 614870100,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 3.4792,
+          "comparisons": 766557,
+          "swaps": 738588,
+          "memory_bytes": 200000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 3.1396,
+          "comparisons": 1001397,
+          "swaps": 325881,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 1.1850,
+          "comparisons": 200000,
+          "swaps": 200000,
+          "memory_bytes": 201024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "small_range",
+      "n": 100000,
+      "seed": 42,
+      "features": {
+        "n": 100000,
+        "sortedness": 0.550000,
+        "cardinality_ratio": 0.200000
+      },
+      "feature_extraction_time_us": 33.90,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.3385,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.3385,
+          "comparisons": 199998,
+          "swaps": 200000,
+          "memory_bytes": 400400,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 17.1320,
+          "comparisons": 3001929,
+          "swaps": 1562069,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 2305.1218,
+          "comparisons": 2475706289,
+          "swaps": 2475606296,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 7.6915,
+          "comparisons": 1632430,
+          "swaps": 1577084,
+          "memory_bytes": 400000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 9.3510,
+          "comparisons": 2191755,
+          "swaps": 696989,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 2.4294,
+          "comparisons": 400000,
+          "swaps": 400000,
+          "memory_bytes": 401024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "large_range",
+      "n": 500,
+      "seed": 42,
+      "features": {
+        "n": 500,
+        "sortedness": 0.465000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 61.00,
+      "oracle_algorithm": "radix_sort",
+      "oracle_time_ms": 0.0053,
+      "rule_prediction": "counting_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0005,
+          "comparisons": 998,
+          "swaps": 0,
+          "memory_bytes": 0,
+          "applicable": false
+        },
+        "heapsort": {
+          "time_ms": 0.0266,
+          "comparisons": 7454,
+          "swaps": 4063,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.0571,
+          "comparisons": 59568,
+          "swaps": 59077,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0136,
+          "comparisons": 4720,
+          "swaps": 4379,
+          "memory_bytes": 2000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0136,
+          "comparisons": 6775,
+          "swaps": 1791,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0053,
+          "comparisons": 2000,
+          "swaps": 2000,
+          "memory_bytes": 3024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "large_range",
+      "n": 1000,
+      "seed": 42,
+      "features": {
+        "n": 1000,
+        "sortedness": 0.465000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 177.20,
+      "oracle_algorithm": "radix_sort",
+      "oracle_time_ms": 0.0099,
+      "rule_prediction": "radix_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0009,
+          "comparisons": 1998,
+          "swaps": 0,
+          "memory_bytes": 0,
+          "applicable": false
+        },
+        "heapsort": {
+          "time_ms": 0.0776,
+          "comparisons": 16880,
+          "swaps": 9118,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.2086,
+          "comparisons": 241795,
+          "swaps": 240804,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0398,
+          "comparisons": 10340,
+          "swaps": 9667,
+          "memory_bytes": 4000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0811,
+          "comparisons": 14997,
+          "swaps": 3696,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0099,
+          "comparisons": 4000,
+          "swaps": 4000,
+          "memory_bytes": 5024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "large_range",
+      "n": 5000,
+      "seed": 42,
+      "features": {
+        "n": 5000,
+        "sortedness": 0.440000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 54.30,
+      "oracle_algorithm": "radix_sort",
+      "oracle_time_ms": 0.0567,
+      "rule_prediction": "radix_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0041,
+          "comparisons": 9998,
+          "swaps": 0,
+          "memory_bytes": 0,
+          "applicable": false
+        },
+        "heapsort": {
+          "time_ms": 0.5182,
+          "comparisons": 107731,
+          "swaps": 57094,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 5.6117,
+          "comparisons": 6251084,
+          "swaps": 6246096,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.3752,
+          "comparisons": 58603,
+          "swaps": 56059,
+          "memory_bytes": 20000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.4458,
+          "comparisons": 90272,
+          "swaps": 21202,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0567,
+          "comparisons": 20000,
+          "swaps": 20000,
+          "memory_bytes": 21024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "large_range",
+      "n": 10000,
+      "seed": 42,
+      "features": {
+        "n": 10000,
+        "sortedness": 0.495000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 142.20,
+      "oracle_algorithm": "radix_sort",
+      "oracle_time_ms": 0.1309,
+      "rule_prediction": "radix_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0088,
+          "comparisons": 19998,
+          "swaps": 0,
+          "memory_bytes": 0,
+          "applicable": false
+        },
+        "heapsort": {
+          "time_ms": 1.2742,
+          "comparisons": 235412,
+          "swaps": 124267,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 21.4216,
+          "comparisons": 25175110,
+          "swaps": 25165123,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.9461,
+          "comparisons": 127218,
+          "swaps": 122122,
+          "memory_bytes": 40000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.9949,
+          "comparisons": 188225,
+          "swaps": 45425,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.1309,
+          "comparisons": 40000,
+          "swaps": 40000,
+          "memory_bytes": 41024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "large_range",
+      "n": 50000,
+      "seed": 42,
+      "features": {
+        "n": 50000,
+        "sortedness": 0.485000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 66.30,
+      "oracle_algorithm": "radix_sort",
+      "oracle_time_ms": 0.6264,
+      "rule_prediction": "radix_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0426,
+          "comparisons": 99998,
+          "swaps": 0,
+          "memory_bytes": 0,
+          "applicable": false
+        },
+        "heapsort": {
+          "time_ms": 8.0698,
+          "comparisons": 1409943,
+          "swaps": 737632,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 631.2221,
+          "comparisons": 621187894,
+          "swaps": 621137908,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 5.2099,
+          "comparisons": 769288,
+          "swaps": 739767,
+          "memory_bytes": 200000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 5.9645,
+          "comparisons": 1093575,
+          "swaps": 253844,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.6264,
+          "comparisons": 200000,
+          "swaps": 200000,
+          "memory_bytes": 201024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "large_range",
+      "n": 100000,
+      "seed": 42,
+      "features": {
+        "n": 100000,
+        "sortedness": 0.440000,
+        "cardinality_ratio": 1.000000
+      },
+      "feature_extraction_time_us": 81.10,
+      "oracle_algorithm": "radix_sort",
+      "oracle_time_ms": 1.2802,
+      "rule_prediction": "radix_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0902,
+          "comparisons": 199998,
+          "swaps": 0,
+          "memory_bytes": 0,
+          "applicable": false
+        },
+        "heapsort": {
+          "time_ms": 15.1218,
+          "comparisons": 3019948,
+          "swaps": 1574934,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 2356.3608,
+          "comparisons": 2495812173,
+          "swaps": 2495712188,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 11.5058,
+          "comparisons": 1638734,
+          "swaps": 1579674,
+          "memory_bytes": 400000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 11.5639,
+          "comparisons": 2348536,
+          "swaps": 529105,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 1.2802,
+          "comparisons": 400000,
+          "swaps": 400000,
+          "memory_bytes": 401024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "clustered",
+      "n": 500,
+      "seed": 42,
+      "features": {
+        "n": 500,
+        "sortedness": 0.480000,
+        "cardinality_ratio": 0.362000
+      },
+      "feature_extraction_time_us": 34.80,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0019,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0019,
+          "comparisons": 998,
+          "swaps": 1000,
+          "memory_bytes": 3744,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.0223,
+          "comparisons": 7441,
+          "swaps": 4057,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.0569,
+          "comparisons": 60824,
+          "swaps": 60327,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0195,
+          "comparisons": 4642,
+          "swaps": 4293,
+          "memory_bytes": 2000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0121,
+          "comparisons": 7205,
+          "swaps": 1811,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0112,
+          "comparisons": 2000,
+          "swaps": 2000,
+          "memory_bytes": 3024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "clustered",
+      "n": 1000,
+      "seed": 42,
+      "features": {
+        "n": 1000,
+        "sortedness": 0.550000,
+        "cardinality_ratio": 0.560000
+      },
+      "feature_extraction_time_us": 52.70,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0046,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0046,
+          "comparisons": 1998,
+          "swaps": 2000,
+          "memory_bytes": 7516,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.0762,
+          "comparisons": 16863,
+          "swaps": 9068,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 0.2194,
+          "comparisons": 252571,
+          "swaps": 251576,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.0350,
+          "comparisons": 10383,
+          "swaps": 9719,
+          "memory_bytes": 4000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.0469,
+          "comparisons": 15198,
+          "swaps": 3921,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0241,
+          "comparisons": 4000,
+          "swaps": 4000,
+          "memory_bytes": 5024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "clustered",
+      "n": 5000,
+      "seed": 42,
+      "features": {
+        "n": 5000,
+        "sortedness": 0.570000,
+        "cardinality_ratio": 0.884000
+      },
+      "feature_extraction_time_us": 48.60,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0314,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0314,
+          "comparisons": 9998,
+          "swaps": 10000,
+          "memory_bytes": 37780,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 0.5404,
+          "comparisons": 107711,
+          "swaps": 57127,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 5.0770,
+          "comparisons": 6154891,
+          "swaps": 6149896,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.4267,
+          "comparisons": 58596,
+          "swaps": 55972,
+          "memory_bytes": 20000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.4635,
+          "comparisons": 88751,
+          "swaps": 22449,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.0969,
+          "comparisons": 20000,
+          "swaps": 20000,
+          "memory_bytes": 21024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "clustered",
+      "n": 10000,
+      "seed": 42,
+      "features": {
+        "n": 10000,
+        "sortedness": 0.495000,
+        "cardinality_ratio": 0.930000
+      },
+      "feature_extraction_time_us": 74.40,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.0936,
+      "rule_prediction": "counting_sort",
+      "rule_correct": true,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.0936,
+          "comparisons": 19998,
+          "swaps": 20000,
+          "memory_bytes": 75820,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 1.1678,
+          "comparisons": 235429,
+          "swaps": 124257,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 21.7744,
+          "comparisons": 25194770,
+          "swaps": 25184777,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 0.8441,
+          "comparisons": 127256,
+          "swaps": 122094,
+          "memory_bytes": 40000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 0.9395,
+          "comparisons": 188476,
+          "swaps": 47454,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 0.2056,
+          "comparisons": 40000,
+          "swaps": 40000,
+          "memory_bytes": 41024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "clustered",
+      "n": 50000,
+      "seed": 42,
+      "features": {
+        "n": 50000,
+        "sortedness": 0.550000,
+        "cardinality_ratio": 0.986000
+      },
+      "feature_extraction_time_us": 80.30,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 0.4458,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 0.4458,
+          "comparisons": 99998,
+          "swaps": 100000,
+          "memory_bytes": 382900,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 7.0218,
+          "comparisons": 1409536,
+          "swaps": 737129,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 561.0986,
+          "comparisons": 626700616,
+          "swaps": 626650625,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 5.4029,
+          "comparisons": 769805,
+          "swaps": 740477,
+          "memory_bytes": 200000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 5.6170,
+          "comparisons": 1095118,
+          "swaps": 262438,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 1.0122,
+          "comparisons": 200000,
+          "swaps": 200000,
+          "memory_bytes": 201024,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "distribution": "clustered",
+      "n": 100000,
+      "seed": 42,
+      "features": {
+        "n": 100000,
+        "sortedness": 0.535000,
+        "cardinality_ratio": 0.990000
+      },
+      "feature_extraction_time_us": 80.00,
+      "oracle_algorithm": "counting_sort",
+      "oracle_time_ms": 1.2796,
+      "rule_prediction": "radix_sort",
+      "rule_correct": false,
+      "algorithm_times": {
+        "counting_sort": {
+          "time_ms": 1.2796,
+          "comparisons": 199998,
+          "swaps": 200000,
+          "memory_bytes": 772228,
+          "applicable": true
+        },
+        "heapsort": {
+          "time_ms": 14.9793,
+          "comparisons": 3018678,
+          "swaps": 1574152,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "insertion_sort": {
+          "time_ms": 2225.3235,
+          "comparisons": 2505012611,
+          "swaps": 2504912622,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "merge_sort": {
+          "time_ms": 11.2049,
+          "comparisons": 1638932,
+          "swaps": 1579969,
+          "memory_bytes": 400000,
+          "applicable": true
+        },
+        "quicksort": {
+          "time_ms": 11.6908,
+          "comparisons": 2279699,
+          "swaps": 551571,
+          "memory_bytes": 0,
+          "applicable": true
+        },
+        "radix_sort": {
+          "time_ms": 2.0177,
+          "comparisons": 400000,
+          "swaps": 400000,
+          "memory_bytes": 401024,
+          "applicable": true
+        }
+      }
+    }
+  ]
+}

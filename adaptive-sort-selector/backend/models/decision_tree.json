@@ -1,0 +1,85 @@
+{
+  "metadata": {
+    "feature_names": [
+      "n",
+      "sortedness",
+      "cardinality_ratio"
+    ],
+    "class_names": [
+      "counting_sort",
+      "insertion_sort",
+      "radix_sort"
+    ],
+    "max_depth": 8,
+    "train_accuracy": 0.9791666666666666,
+    "test_accuracy": 0.9166666666666666,
+    "train_samples": 48,
+    "test_samples": 12,
+    "tree_depth": 4,
+    "tree_leaves": 5,
+    "num_nodes": 9
+  },
+  "nodes": [
+    {
+      "is_leaf": false,
+      "feature_index": 1,
+      "feature_name": "sortedness",
+      "threshold": 0.9550000131130219,
+      "left_child": 1,
+      "right_child": 8,
+      "samples": 48
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 1,
+      "feature_name": "sortedness",
+      "threshold": 0.49000000953674316,
+      "left_child": 2,
+      "right_child": 7,
+      "samples": 43
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 1,
+      "feature_name": "sortedness",
+      "threshold": 0.2199999988079071,
+      "left_child": 3,
+      "right_child": 4,
+      "samples": 11
+    },
+    {
+      "is_leaf": true,
+      "class_label": "counting_sort",
+      "samples": 5
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 1,
+      "feature_name": "sortedness",
+      "threshold": 0.4750000089406967,
+      "left_child": 5,
+      "right_child": 6,
+      "samples": 6
+    },
+    {
+      "is_leaf": true,
+      "class_label": "radix_sort",
+      "samples": 4
+    },
+    {
+      "is_leaf": true,
+      "class_label": "counting_sort",
+      "samples": 2
+    },
+    {
+      "is_leaf": true,
+      "class_label": "counting_sort",
+      "samples": 32
+    },
+    {
+      "is_leaf": true,
+      "class_label": "insertion_sort",
+      "samples": 5
+    }
+  ]
+}
