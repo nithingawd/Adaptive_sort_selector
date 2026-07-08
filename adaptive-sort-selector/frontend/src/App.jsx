@@ -9,6 +9,14 @@ import './index.css';
 
 function App() {
   const [serverStatus, setServerStatus] = useState(null);
+  const [theme, setTheme] = useState(() => {
+    return localStorage.getItem('theme') || 'dark';
+  });
+
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', theme);
+    localStorage.setItem('theme', theme);
+  }, [theme]);
 
   useEffect(() => {
     api.health()
@@ -24,6 +32,7 @@ function App() {
   }, []);
 
   const isOnline = serverStatus?.status === 'ok';
+  const isLight = theme === 'light';
 
   return (
     <BrowserRouter>
@@ -54,6 +63,14 @@ function App() {
           </nav>
 
           <div className="sidebar-footer">
+            <div
+              className="theme-toggle"
+              onClick={() => setTheme(t => t === 'dark' ? 'light' : 'dark')}
+              title={isLight ? 'Switch to dark mode' : 'Switch to light mode'}
+            >
+              <span className="theme-toggle-label">{isLight ? 'Light' : 'Dark'}</span>
+              <div className={`theme-toggle-track ${isLight ? 'active' : ''}`}></div>
+            </div>
             <div className="server-status">
               <span className={`status-dot ${isOnline ? '' : 'offline'}`}></span>
               {isOnline ? 'Server Online' : 'Server Offline'}
