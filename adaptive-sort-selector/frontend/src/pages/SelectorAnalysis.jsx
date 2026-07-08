@@ -63,13 +63,13 @@ export default function SelectorAnalysis() {
         </div>
         <div className="card">
           <div className="empty-state">
-            <div className="empty-state-icon">📈</div>
+            <div className="empty-state-icon"></div>
             <h3>No oracle data available</h3>
             <p style={{ color: 'var(--text-muted)', marginTop: 8 }}>
               Run the Benchmark Runner first, or ensure oracle_results.json exists.
             </p>
             <button className="btn btn-primary" style={{ marginTop: 16 }} onClick={loadData}>
-              ↻ Retry
+              Retry
             </button>
           </div>
         </div>
@@ -300,22 +300,22 @@ export default function SelectorAnalysis() {
       <div className="card">
         <div className="card-header">
           <div className="card-title">Per-Experiment Detail</div>
-          <button className="btn btn-secondary btn-sm" onClick={() => {
-            const csv = [
-              'Distribution,Size,Oracle,Oracle Time (ms),Rule Prediction,Rule Correct,Rule Time (ms),Gap Ratio,Feature Extraction (us)',
-              ...perfGaps.map(g =>
-                `${g.distribution},${g.n},${g.oracle},${g.oracle_time.toFixed(4)},${g.rule_prediction},${g.rule_correct},${g.rule_time.toFixed(4)},${g.overhead_ratio.toFixed(3)},${g.feature_extraction_us.toFixed(1)}`
-              )
-            ].join('\n');
-            const blob = new Blob([csv], { type: 'text/csv' });
-            const url = URL.createObjectURL(blob);
-            const a = document.createElement('a');
-            a.href = url;
-            a.download = 'selector_analysis.csv';
-            a.click();
-          }}>
-            📥 Export CSV
-          </button>
+            <button className="btn btn-secondary btn-sm" onClick={() => {
+              const csv = [
+                'Distribution,Size,Oracle,Oracle Time (ms),Rule Prediction,Rule Correct,Rule Time (ms),Gap Ratio,Feature Extraction (us)',
+                ...perfGaps.map(g =>
+                  `${g.distribution},${g.n},${g.oracle},${g.oracle_time.toFixed(4)},${g.rule_prediction},${g.rule_correct},${g.rule_time.toFixed(4)},${g.overhead_ratio.toFixed(3)},${g.feature_extraction_us.toFixed(1)}`
+                )
+              ].join('\n');
+              const blob = new Blob([csv], { type: 'text/csv' });
+              const url = URL.createObjectURL(blob);
+              const a = document.createElement('a');
+              a.href = url;
+              a.download = 'selector_analysis.csv';
+              a.click();
+            }}>
+              Export CSV
+            </button>
         </div>
         <div style={{ overflowX: 'auto', maxHeight: 400 }}>
           <table className="data-table">
@@ -359,7 +359,7 @@ export default function SelectorAnalysis() {
       {modelInfo?.metadata && (
         <div className="card" style={{ marginTop: 24 }}>
           <div className="card-header">
-            <div className="card-title">🤖 ML Model Details</div>
+            <div className="card-title">ML Model Details</div>
           </div>
           <div className="form-row">
             <div>

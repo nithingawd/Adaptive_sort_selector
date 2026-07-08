@@ -4,6 +4,7 @@ import { api } from './api/client';
 import DatasetExplorer from './pages/DatasetExplorer';
 import BenchmarkRunner from './pages/BenchmarkRunner';
 import SelectorAnalysis from './pages/SelectorAnalysis';
+import SortingVisualizer from './pages/SortingVisualizer';
 import './index.css';
 
 function App() {
@@ -35,16 +36,20 @@ function App() {
 
           <nav className="sidebar-nav">
             <NavLink to="/" end className={({isActive}) => `nav-link ${isActive ? 'active' : ''}`}>
-              <span className="nav-icon">📊</span>
+              <span className="nav-icon"></span>
               Dataset Explorer
             </NavLink>
             <NavLink to="/benchmark" className={({isActive}) => `nav-link ${isActive ? 'active' : ''}`}>
-              <span className="nav-icon">⚡</span>
+              <span className="nav-icon"></span>
               Benchmark Runner
             </NavLink>
             <NavLink to="/analysis" className={({isActive}) => `nav-link ${isActive ? 'active' : ''}`}>
-              <span className="nav-icon">🎯</span>
+              <span className="nav-icon"></span>
               Selector Analysis
+            </NavLink>
+            <NavLink to="/visualizer" className={({isActive}) => `nav-link ${isActive ? 'active' : ''}`}>
+              <span className="nav-icon"></span>
+              Sorting Visualizer
             </NavLink>
           </nav>
 
@@ -53,7 +58,7 @@ function App() {
               <span className={`status-dot ${isOnline ? '' : 'offline'}`}></span>
               {isOnline ? 'Server Online' : 'Server Offline'}
               {isOnline && serverStatus.ml_model_loaded && (
-                <span style={{marginLeft: 'auto', fontSize: '0.7rem', color: 'var(--accent-emerald)'}}>ML ✓</span>
+                <span style={{marginLeft: 'auto', fontSize: '0.7rem', color: 'var(--accent-emerald)'}}>ML Ready</span>
               )}
             </div>
           </div>
@@ -64,6 +69,7 @@ function App() {
             <Route path="/" element={<DatasetExplorer />} />
             <Route path="/benchmark" element={<BenchmarkRunner />} />
             <Route path="/analysis" element={<SelectorAnalysis />} />
+            <Route path="/visualizer" element={<SortingVisualizer />} />
           </Routes>
         </main>
       </div>

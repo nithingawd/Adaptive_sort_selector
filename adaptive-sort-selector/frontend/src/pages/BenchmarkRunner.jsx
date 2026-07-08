@@ -161,7 +161,7 @@ export default function BenchmarkRunner() {
         <div className="card-header">
           <div className="card-title">Experiment Configuration</div>
           <button className="btn btn-primary" onClick={handleRun} disabled={loading}>
-            {loading ? '⏳ Running Experiment...' : '🚀 Run Experiment'}
+            {loading ? 'Running Experiment...' : 'Run Experiment'}
           </button>
         </div>
 
@@ -341,7 +341,7 @@ export default function BenchmarkRunner() {
                 a.download = 'benchmark_results.csv';
                 a.click();
               }}>
-                📥 Export CSV
+                Export CSV
               </button>
             </div>
             <div style={{ overflowX: 'auto', maxHeight: 400 }}>
@@ -387,7 +387,7 @@ export default function BenchmarkRunner() {
       {!results && !loading && (
         <div className="card">
           <div className="empty-state">
-            <div className="empty-state-icon">⚡</div>
+            <div className="empty-state-icon"></div>
             <h3>Configure and run an experiment</h3>
             <p style={{ color: 'var(--text-muted)', marginTop: 8 }}>
               Select distributions and sizes above, then click Run Experiment

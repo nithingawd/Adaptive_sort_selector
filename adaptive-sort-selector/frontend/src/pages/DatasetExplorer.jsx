@@ -14,52 +14,52 @@ const DISTRIBUTION_INFO = {
   random_uniform: {
     name: 'Random Uniform',
     desc: 'Values drawn uniformly at random from [0, n). No inherent order. This is the most common "worst case" for adaptive algorithms.',
-    icon: '🎲',
+    icon: '',
   },
   nearly_sorted: {
     name: 'Nearly Sorted',
     desc: 'A sorted array with ~5% of elements randomly swapped. Tests how well algorithms exploit existing order.',
-    icon: '📈',
+    icon: '',
   },
   reverse_sorted: {
     name: 'Reverse Sorted',
     desc: 'Fully sorted in descending order. Worst case for naive quicksort and insertion sort.',
-    icon: '📉',
+    icon: '',
   },
   many_duplicates: {
     name: 'Many Duplicates',
     desc: 'Values from a small range [0, n/4). High duplication rate tests counting-based algorithms.',
-    icon: '🔁',
+    icon: '',
   },
   few_unique: {
     name: 'Few Unique',
     desc: 'Only ~10 distinct values regardless of array size. Extreme duplication — ideal for counting sort.',
-    icon: '🏷️',
+    icon: '',
   },
   pipe_organ: {
     name: 'Pipe Organ',
     desc: 'Values ascend to n/2 then descend — shaped like ∧. Partially sorted but with a single inversion point.',
-    icon: '⛰️',
+    icon: '',
   },
   sorted: {
     name: 'Sorted',
     desc: 'Already perfectly sorted in ascending order. Best case for insertion sort and adaptive algorithms.',
-    icon: '✅',
+    icon: '',
   },
   small_range: {
     name: 'Small Range',
     desc: 'Values in [0, 100) regardless of n. Very bounded range makes counting sort highly efficient.',
-    icon: '📏',
+    icon: '',
   },
   large_range: {
     name: 'Large Range',
     desc: 'Values spread across [0, 10⁹). Wide range stresses radix sort and defeats counting sort.',
-    icon: '🌐',
+    icon: '',
   },
   clustered: {
     name: 'Clustered',
     desc: 'Values grouped into ~10 clusters with small variance within each. Simulates real-world categorical data.',
-    icon: '🫧',
+    icon: '',
   },
 };
 
@@ -254,13 +254,13 @@ export default function DatasetExplorer() {
             className={`mode-tab ${inputMode === 'generate' ? 'active' : ''}`}
             onClick={() => setInputMode('generate')}
           >
-            🎲 Generate Dataset
+            Generate Dataset
           </button>
           <button
             className={`mode-tab ${inputMode === 'custom' ? 'active' : ''}`}
             onClick={() => setInputMode('custom')}
           >
-            ✏️ Custom Array
+            Custom Array
           </button>
         </div>
 
@@ -309,7 +309,7 @@ export default function DatasetExplorer() {
                 {showSeedInfo && (
                   <div className="seed-info-popup">
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'start', marginBottom: 8 }}>
-                      <strong style={{ color: 'var(--text-primary)', fontSize: '0.85rem' }}>🌱 What is a Seed?</strong>
+                      <strong style={{ color: 'var(--text-primary)', fontSize: '0.85rem' }}>What is a Seed?</strong>
                       <button className="dist-info-close" onClick={() => setShowSeedInfo(false)} style={{ padding: '2px 6px', fontSize: '0.85rem' }}>✕</button>
                     </div>
                     <p style={{ color: 'var(--text-secondary)', fontSize: '0.8rem', lineHeight: 1.5, margin: 0 }}>
@@ -323,7 +323,7 @@ export default function DatasetExplorer() {
               </div>
               <div className="form-group" style={{ display: 'flex', alignItems: 'flex-end' }}>
                 <button className="btn btn-primary" onClick={handleGenerate} disabled={loading}>
-                  {loading ? '⏳ Generating...' : '🎲 Generate & Analyze'}
+                  {loading ? 'Generating...' : 'Generate & Analyze'}
                 </button>
               </div>
             </div>
@@ -370,10 +370,10 @@ export default function DatasetExplorer() {
             </div>
             <div style={{ display: 'flex', gap: 12, alignItems: 'center', flexWrap: 'wrap' }}>
               <button className="btn btn-primary" onClick={handleCustomSubmit} disabled={loading || !customText.trim()}>
-                {loading ? '⏳ Analyzing...' : '📤 Upload & Analyze'}
+                {loading ? 'Analyzing...' : 'Upload & Analyze'}
               </button>
               <button className="btn btn-secondary" onClick={() => fileInputRef.current?.click()}>
-                📁 Import from File
+                Import from File
               </button>
               <input
                 ref={fileInputRef}
@@ -402,7 +402,7 @@ export default function DatasetExplorer() {
           </div>
         )}
 
-        {error && <div className="badge badge-error" style={{ marginTop: 12, padding: '6px 12px', fontSize: '0.82rem' }}>⚠ {error}</div>}
+        {error && <div className="badge badge-error" style={{ marginTop: 12, padding: '6px 12px', fontSize: '0.82rem' }}>Error: {error}</div>}
       </div>
 
       {result && (
@@ -437,7 +437,7 @@ export default function DatasetExplorer() {
               <div className="card">
                 <div className="card-header">
                   <div>
-                    <div className="card-title">🔧 Rule-Based Selector</div>
+                    <div className="card-title">Rule-Based Selector</div>
                     <div className="card-subtitle">Hand-coded decision tree</div>
                   </div>
                   <span className="badge badge-info">{prediction.rule_selector.prediction_time_us.toFixed(1)}µs</span>
@@ -449,7 +449,7 @@ export default function DatasetExplorer() {
               <div className="card">
                 <div className="card-header">
                   <div>
-                    <div className="card-title">🤖 ML Selector</div>
+                    <div className="card-title">ML Selector</div>
                     <div className="card-subtitle">Decision tree (scikit-learn)</div>
                   </div>
                   <span className="badge badge-success">{prediction.ml_selector.prediction_time_us.toFixed(1)}µs</span>
@@ -478,7 +478,7 @@ export default function DatasetExplorer() {
               <div className="card-header">
                 <div className="card-title">Algorithm Benchmark</div>
                 <button className="btn btn-secondary btn-sm" onClick={handleBenchmark} disabled={loading}>
-                  {benchResult ? '↻ Re-run' : '▶ Run Benchmark'}
+                  {benchResult ? 'Re-run' : 'Run Benchmark'}
                 </button>
               </div>
               {benchResult ? (
@@ -492,7 +492,7 @@ export default function DatasetExplorer() {
                 </>
               ) : (
                 <div className="empty-state">
-                  <div className="empty-state-icon">⚡</div>
+                  <div className="empty-state-icon"></div>
                   <h3>Click "Run Benchmark" to compare algorithms</h3>
                 </div>
               )}
@@ -504,7 +504,7 @@ export default function DatasetExplorer() {
       {!result && !loading && (
         <div className="card">
           <div className="empty-state">
-            <div className="empty-state-icon">📊</div>
+            <div className="empty-state-icon"></div>
             <h3>{inputMode === 'generate' ? 'Select a distribution and size, then click Generate' : 'Enter or import an array above'}</h3>
             <p style={{ color: 'var(--text-muted)', marginTop: 8 }}>
               Explore how input features affect algorithm selection
