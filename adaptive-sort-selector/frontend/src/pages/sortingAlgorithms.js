@@ -584,6 +584,118 @@ export function* radixSort(inputArray) {
     `Radix sort complete! ${numDigits} passes, ${s.swaps} total moves.`);
 }
 
+// ========================== BUBBLE SORT =====================================
+// Classic optimised bubble sort: each pass bubbles the largest unsorted
+// element to its final position. Includes early-exit when already sorted.
+export function* bubbleSort(inputArray) {
+  const arr = [...inputArray];
+  const n = arr.length;
+  const s = emptyStats();
+  const sorted = new Set();
+  const detailed = n <= 60;
+
+  yield step(arr, hl(), s, 'Initialize',
+    'Starting bubble sort. Each pass moves the largest unsorted element to the end.');
+
+  for (let pass = 0; pass < n - 1; pass++) {
+    s.currentPass = pass + 1;
+    s.totalPasses = n - 1;
+    let swapped = false;
+    const limit = n - 1 - pass;      // elements after this index are sorted
+
+    for (let i = 0; i < limit; i++) {
+      s.comparisons++;
+      s.arrayAccesses += 2;
+
+      if (detailed) {
+        yield step(arr, hl({ sorted: [...sorted], comparing: [i, i + 1] }), s,
+          `Pass ${pass + 1}`, `Comparing arr[${i}]=${arr[i]} with arr[${i + 1}]=${arr[i + 1]}.`);
+      }
+
+      if (arr[i] > arr[i + 1]) {
+        [arr[i], arr[i + 1]] = [arr[i + 1], arr[i]];
+        s.swaps++;
+        swapped = true;
+
+        yield step(arr, hl({ sorted: [...sorted], swapping: [i, i + 1] }), s,
+          'Swap', `arr[${i}] > arr[${i + 1}], swapped. Now arr[${i}]=${arr[i]}, arr[${i + 1}]=${arr[i + 1]}.`);
+      }
+    }
+
+    // The element at position `limit` is now in its final sorted position
+    sorted.add(limit);
+
+    yield step(arr, hl({ sorted: [...sorted] }), s,
+      'Pass Done', `Pass ${pass + 1} complete. arr[${limit}]=${arr[limit]} is in its final position.`);
+
+    if (!swapped) {
+      // Mark all remaining elements as sorted (array is already ordered)
+      for (let k = 0; k <= limit; k++) sorted.add(k);
+      yield step(arr, hl({ sorted: [...sorted] }), s,
+        'Early Exit', 'No swaps this pass — array is already sorted. Terminating early.');
+      break;
+    }
+  }
+
+  sorted.add(0);
+  const allIdx = Array.from({ length: n }, (_, i) => i);
+  yield step(arr, hl({ sorted: allIdx }), s, 'Complete',
+    `Bubble sort complete! ${s.comparisons} comparisons, ${s.swaps} swaps across ${s.currentPass} pass${s.currentPass > 1 ? 'es' : ''}.`);
+}
+
+// ========================== SELECTION SORT ===================================
+// Finds the minimum in the unsorted suffix, swaps it into place. Always
+// performs exactly n*(n-1)/2 comparisons regardless of input order.
+export function* selectionSort(inputArray) {
+  const arr = [...inputArray];
+  const n = arr.length;
+  const s = emptyStats();
+  const sorted = new Set();
+
+  yield step(arr, hl(), s, 'Initialize',
+    'Starting selection sort. Each pass selects the minimum from the unsorted portion and places it at the front.');
+
+  for (let i = 0; i < n - 1; i++) {
+    let minIdx = i;
+
+    yield step(arr, hl({ sorted: [...sorted], inserting: [i] }), s,
+      'Find Min', `Searching for minimum in arr[${i}..${n - 1}]. Current candidate: arr[${i}]=${arr[i]}.`);
+
+    for (let j = i + 1; j < n; j++) {
+      s.comparisons++;
+      s.arrayAccesses += 2;
+
+      yield step(arr, hl({ sorted: [...sorted], inserting: [minIdx], comparing: [j] }), s,
+        'Compare', `Comparing arr[${j}]=${arr[j]} with current min arr[${minIdx}]=${arr[minIdx]}.`);
+
+      if (arr[j] < arr[minIdx]) {
+        minIdx = j;
+        yield step(arr, hl({ sorted: [...sorted], inserting: [minIdx], comparing: [j] }), s,
+          'New Min', `New minimum found: arr[${minIdx}]=${arr[minIdx]}.`);
+      }
+    }
+
+    if (minIdx !== i) {
+      yield step(arr, hl({ sorted: [...sorted], swapping: [i, minIdx] }), s,
+        'Swap', `Swapping arr[${i}]=${arr[i]} with min arr[${minIdx}]=${arr[minIdx]}.`);
+      [arr[i], arr[minIdx]] = [arr[minIdx], arr[i]];
+      s.swaps++;
+    } else {
+      yield step(arr, hl({ sorted: [...sorted], inserting: [i] }), s,
+        'In Place', `arr[${i}]=${arr[i]} is already the minimum — no swap needed.`);
+    }
+
+    sorted.add(i);
+    yield step(arr, hl({ sorted: [...sorted] }), s,
+      'Placed', `arr[${i}]=${arr[i]} is now in its final sorted position.`);
+  }
+
+  sorted.add(n - 1);
+  const allIdx = Array.from({ length: n }, (_, i) => i);
+  yield step(arr, hl({ sorted: allIdx }), s, 'Complete',
+    `Selection sort complete! ${s.comparisons} comparisons, ${s.swaps} swaps.`);
+}
+
 // ========================== ALGORITHM METADATA ==============================
 export const ALGORITHM_INFO = {
   insertion_sort: {
@@ -663,5 +775,31 @@ export const ALGORITHM_INFO = {
     adaptive: false,
     time: { best: 'O(d·n)', avg: 'O(d·n)', worst: 'O(d·n)' },
     space: 'O(n + b)',
+  },
+  bubble_sort: {
+    key: 'bubble_sort',
+    name: 'Bubble Sort',
+    icon: '',
+    generator: bubbleSort,
+    description: 'Repeatedly steps through the array, comparing adjacent elements and swapping them if out of order. Includes an early-exit optimisation when no swaps occur in a pass.',
+    stable: true,
+    inPlace: true,
+    recursive: false,
+    adaptive: true,
+    time: { best: 'O(n)', avg: 'O(n²)', worst: 'O(n²)' },
+    space: 'O(1)',
+  },
+  selection_sort: {
+    key: 'selection_sort',
+    name: 'Selection Sort',
+    icon: '',
+    generator: selectionSort,
+    description: 'Divides the array into a sorted prefix and an unsorted suffix. Each pass scans the suffix for its minimum element and swaps it to the front of the suffix.',
+    stable: false,
+    inPlace: true,
+    recursive: false,
+    adaptive: false,
+    time: { best: 'O(n²)', avg: 'O(n²)', worst: 'O(n²)' },
+    space: 'O(1)',
   },
 };

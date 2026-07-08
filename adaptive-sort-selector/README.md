@@ -23,7 +23,7 @@ adaptive-sort-selector/
 ├── frontend/                   # React + Vite dashboard
 │   └── src/
 │       ├── api/                # API client
-│       ├── pages/              # Dataset Explorer, Benchmark Runner, Selector Analysis
+│       ├── pages/              # Dataset Explorer, Benchmark Runner, Selector Analysis, Sorting Visualizer
 │       └── index.css           # Design system
 └── build.ps1                   # Build script
 ```
@@ -93,6 +93,8 @@ All algorithms are implemented from scratch (no `std::sort`):
 4. **Heapsort** — max-heap with heapify call tracking
 5. **Counting Sort** — graceful decline for range > 10×n
 6. **Radix Sort** — LSD base-256, handles negative numbers
+7. **Bubble Sort** — adjacent element comparisons with early-exit optimization (visualizer only)
+8. **Selection Sort** — scan-based minimum selection and swapping (visualizer only)
 
 ## Dataset Generators
 
