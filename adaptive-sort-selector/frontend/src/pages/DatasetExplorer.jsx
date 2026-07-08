@@ -170,7 +170,7 @@ export default function DatasetExplorer() {
     const min = Math.min(...values);
     const max = Math.max(...values);
     if (min === max) {
-      return { labels: [min], datasets: [{ label: 'Frequency', data: [values.length], backgroundColor: 'rgba(99, 102, 241, 0.6)', borderColor: 'rgba(99, 102, 241, 1)', borderWidth: 1, borderRadius: 2 }] };
+      return { labels: [min], datasets: [{ label: 'Frequency', data: [values.length], backgroundColor: 'rgba(148, 163, 184, 0.6)', borderColor: 'rgba(148, 163, 184, 1)', borderWidth: 1, borderRadius: 2 }] };
     }
     const bins = 30;
     const binWidth = (max - min + 1) / bins;
@@ -184,8 +184,8 @@ export default function DatasetExplorer() {
       datasets: [{
         label: 'Frequency',
         data: counts,
-        backgroundColor: 'rgba(99, 102, 241, 0.6)',
-        borderColor: 'rgba(99, 102, 241, 1)',
+        backgroundColor: 'rgba(148, 163, 184, 0.6)',
+        borderColor: 'rgba(148, 163, 184, 1)',
         borderWidth: 1,
         borderRadius: 2,
       }]
@@ -198,7 +198,7 @@ export default function DatasetExplorer() {
     const algos = Object.keys(bench.algorithm_results);
     const times = algos.map(a => bench.algorithm_results[a].median.time_ms);
     const colors = algos.map(a =>
-      a === bench.oracle_algorithm ? 'rgba(16, 185, 129, 0.7)' : 'rgba(99, 102, 241, 0.5)'
+      a === bench.oracle_algorithm ? 'rgba(16, 185, 129, 0.7)' : 'rgba(148, 163, 184, 0.5)'
     );
     return {
       labels: algos.map(a => a.replace('_', ' ')),

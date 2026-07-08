@@ -10,7 +10,7 @@ const ALGO_COLORS = {
   merge_sort: '#3b82f6',
   quicksort: '#10b981',
   heapsort: '#f59e0b',
-  counting_sort: '#a855f7',
+  counting_sort: '#64748b',
   radix_sort: '#22d3ee',
 };
 
@@ -143,8 +143,8 @@ export default function SelectorAnalysis() {
         modelInfo?.metadata?.test_accuracy ? modelInfo.metadata.test_accuracy * 100 : 0,
         100,
       ],
-      backgroundColor: ['rgba(99, 102, 241, 0.6)', 'rgba(16, 185, 129, 0.6)', 'rgba(245, 158, 11, 0.3)'],
-      borderColor: ['#6366f1', '#10b981', '#f59e0b'],
+      backgroundColor: ['rgba(148, 163, 184, 0.6)', 'rgba(16, 185, 129, 0.6)', 'rgba(245, 158, 11, 0.3)'],
+      borderColor: ['#94a3b8', '#10b981', '#f59e0b'],
       borderWidth: 2,
       borderRadius: 6,
     }]
@@ -156,8 +156,8 @@ export default function SelectorAnalysis() {
     datasets: [{
       label: 'Oracle Wins',
       data: Object.keys(oracleWins).filter(k => oracleWins[k] > 0).map(k => oracleWins[k]),
-      backgroundColor: Object.keys(oracleWins).filter(k => oracleWins[k] > 0).map(k => (ALGO_COLORS[k] || '#6366f1') + '99'),
-      borderColor: Object.keys(oracleWins).filter(k => oracleWins[k] > 0).map(k => ALGO_COLORS[k] || '#6366f1'),
+      backgroundColor: Object.keys(oracleWins).filter(k => oracleWins[k] > 0).map(k => (ALGO_COLORS[k] || '#94a3b8') + '99'),
+      borderColor: Object.keys(oracleWins).filter(k => oracleWins[k] > 0).map(k => ALGO_COLORS[k] || '#94a3b8'),
       borderWidth: 2,
       borderRadius: 6,
     }]
@@ -186,8 +186,8 @@ export default function SelectorAnalysis() {
     datasets: [{
       label: 'Rule Accuracy %',
       data: distNames.map(d => (distAccuracy[d].ruleCorrect / distAccuracy[d].total) * 100),
-      backgroundColor: 'rgba(99, 102, 241, 0.5)',
-      borderColor: '#6366f1',
+      backgroundColor: 'rgba(148, 163, 184, 0.5)',
+      borderColor: '#94a3b8',
       borderWidth: 2,
       borderRadius: 4,
     }]

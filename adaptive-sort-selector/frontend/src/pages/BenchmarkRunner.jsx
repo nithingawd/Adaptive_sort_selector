@@ -17,7 +17,7 @@ const ALGO_COLORS = {
   merge_sort: '#3b82f6',
   quicksort: '#10b981',
   heapsort: '#f59e0b',
-  counting_sort: '#a855f7',
+  counting_sort: '#64748b',
   radix_sort: '#22d3ee',
 };
 
@@ -114,7 +114,7 @@ export default function BenchmarkRunner() {
   };
 
   const getHeatColor = (value, max) => {
-    if (max === 0) return 'rgba(99, 102, 241, 0.1)';
+    if (max === 0) return 'rgba(148, 163, 184, 0.1)';
     const ratio = Math.min(value / max, 1);
     // Green (fast) -> Yellow -> Red (slow)
     if (ratio < 0.1) return `rgba(16, 185, 129, ${0.3 + ratio * 3})`;
